@@ -6,8 +6,7 @@
 
 ## 🚀 Projects
 
-### [vlb.gg](https://vlb.gg)
-Stats without context mean little. vlb.gg puts every VALORANT pro in perspective.
+ **[vlb.gg](https://vlb.gg)** - Stats without context mean little. vlb.gg puts every VALORANT pro in perspective.
 
 ## 🧰 Tech Stack
 
